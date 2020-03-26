@@ -11,7 +11,8 @@
 
 ### 1. Visual Studio 2019 Build Tools
 1. Download "Build Tools for Visual Studio 2019" setup [here](https://visualstudio.microsoft.com/downloads/)
-2. Select the C++ Build Tools workload
+2. Select the following workloads:
+  - C++ Build Tools
 3. Select the following components:
  - MSVC v142 - VS 2019 C++ x64/x86 build tools (v14.25)
  - Windows 10 SDK (10.0.16299.0)
@@ -31,7 +32,7 @@
 2. Run the setup (add to PATH)
 
 ### 5. Install Python 3.6
-1. download python setup [here](https://www.python.org/downloads/release/python-368/)
+1. Download python setup [here](https://www.python.org/downloads/release/python-368/)
 2. Run the setup (add to PATH)
 
 ### 6. Install VSCodium
